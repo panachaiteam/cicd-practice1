@@ -6,7 +6,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-base: '/cicd_practice1/',
+base: '/cicd-practice1/',
 plugins: [
     vue(),
     vueDevTools(),
